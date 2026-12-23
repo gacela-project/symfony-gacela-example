@@ -26,7 +26,7 @@ your factories the services Symfony already built (e.g. the Doctrine `EntityMana
 
 - PHP **8.3+**
 - Symfony **7.4** (LTS)
-- Gacela **2.6+**
+- Gacela **2.9+**
 - Doctrine **ORM 3** (this example uses SQLite, so there is nothing to install)
 
 ## Getting started
